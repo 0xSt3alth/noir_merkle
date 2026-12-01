@@ -1,0 +1,6 @@
+[package]
+name = "noir_merkle"
+type = "lib"
+authors = ["jb"]
+
+[dependencies]
